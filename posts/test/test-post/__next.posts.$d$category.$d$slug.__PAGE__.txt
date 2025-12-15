@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+2:T69c,<h1>title</h1>
+<h2>title 2</h2>
+<h3>title 3</h3>
+<hr>
+<ul>
+<li>123</li>
+<li>123</li>
+<li>123</li>
+</ul>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#fff;color:#24292e" tabindex="0" data-language="ts" data-theme="github-light"><code data-language="ts" data-theme="github-light" style="display: grid;"><span data-line=""><span style="color:#24292E">console.</span><span style="color:#6F42C1">log</span><span style="color:#24292E">(</span><span style="color:#032F62">'test'</span><span style="color:#24292E">)</span></span></code></pre></figure>
+<p>test</p>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#fff;color:#24292e" tabindex="0" data-language="python" data-theme="github-light"><code data-language="python" data-theme="github-light" style="display: grid;"><span data-line=""><span style="color:#005CC5">print</span><span style="color:#24292E">(</span><span style="color:#032F62">"abc"</span><span style="color:#24292E">)</span></span></code></pre></figure>
+<p>test</p>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#fff;color:#24292e" tabindex="0" data-language="java" data-theme="github-light"><code data-language="java" data-theme="github-light" style="display: grid;"><span data-line=""> </span>
+<span data-line=""><span style="color:#24292E">System.out.</span><span style="color:#6F42C1">println</span><span style="color:#24292E">(</span><span style="color:#032F62">"test"</span><span style="color:#24292E">)</span></span>
+<span data-line=""> </span></code></pre></figure>
+<p>test</p>
+<p><img src="/posts/test/test-post.md/1.png" alt="테스트 이미지"></p>
+<p>inline code : <code>inline code</code></p>0:{"buildId":"B0EghkcBftiMGZalebtjx","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-3xl px-6 py-16","children":["$","article",null,{"className":"prose prose-neutral max-w-none","children":[["$","p",null,{"className":"text-sm text-gray-400 mb-2","children":"test"}],["$","h1",null,{"children":"Test Title"}],["$","p",null,{"className":"text-sm text-gray-500","children":"2025-01-01"}],["$","div",null,{"className":"mt-8","dangerouslySetInnerHTML":{"__html":"$2"}}]]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
